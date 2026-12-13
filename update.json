@@ -1,18 +1,18 @@
 {
-  "version": "0.3.30",
-  "versionCode": 633,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.30-vc633.apk",
-  "size": 19030712,
-  "sha256": "0811ef7d07ace07f1b3c642e6c0e75c401fdf065a468d244cd1b6e236f0de7ee",
-  "publishedAt": "2026-12-13T03:50:36Z",
+  "version": "0.3.31",
+  "versionCode": 634,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.31-vc634.apk",
+  "size": 19030772,
+  "sha256": "a8e685b7dd4a8db811dae22a98b8eb3ad067971753d5877cefbe9d3d2969a5e2",
+  "publishedAt": "2026-12-13T04:05:54Z",
   "notes": [
-    "封面上的歌名加了压在封面下半张的深色渐变，黑白封面上都看得清；字号跟着卡片大小走",
-    "删掉页顶中间那块「歌单名」浮标，连同它的图标一起，页头干净了",
-    "白边底下仍是左播放、右加号两颗按钮，卡片定高不重叠"
+    "修掉从别的页面退回歌单时偶发一片空白（只在边上露出一张卡）的问题",
+    "容器尺寸量出来之后会按当前那张重新落位、并重算可见卡片；真算空了也会立刻补算",
+    "封面歌名、白边下的两颗粒按钮、卡片定高都保持 0.3.30 的样子"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.30/Huanhu-0.3.30-vc633.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.30/Huanhu-0.3.30-vc633.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.30-vc633.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.31/Huanhu-0.3.31-vc634.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.31/Huanhu-0.3.31-vc634.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.31-vc634.apk"
   ]
 }
