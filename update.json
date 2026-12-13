@@ -1,20 +1,21 @@
 {
-  "version": "0.3.36",
-  "versionCode": 639,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.36-vc639.apk",
-  "size": 19033620,
-  "sha256": "55ef4a97cccf5477f05686aec59b410e82344087cd3bfac17f5f7087bd5e2bde",
-  "publishedAt": "2026-12-13T08:15:00Z",
+  "version": "0.3.37",
+  "versionCode": 640,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.37-vc640.apk",
+  "size": 19033548,
+  "sha256": "6ec68849bcbdcbc0f8effdaf129f6d367e944b80580708f39db5f1b87b897843",
+  "publishedAt": "2026-12-13T09:05:00Z",
   "notes": [
-    "左上角的音源切换按钮放大一圈（头像 34px、按钮 44px），点起来不再费劲",
-    "右下角那颗圆封面可以换边了：点另一侧下角那颗淡影，它顺着一条不回荡的弧滑过去，落稳在那边；再点回来就滑回右下角",
-    "换边时圆盘会顺着方向轻轻拉长、落地回正（手感和屿灵那只角窗一致：ω≈11 的临界阻尼，不弹跳）",
-    "换到哪边记在本地，下次打开还在那边；播放卡也跟着在那一侧展开，圆角朝向、展开原点一起翻过去",
-    "上一条的「磨砂再透一档」保持：白底 38% / 深底 34%，模糊 32px"
+    "另一侧那颗淡影去掉了：现在按住圆封面往左一甩就滑到左下角，甩回来就回到右下角，页面上不多一颗控件",
+    "滑行的回弹不再拖尾：位移改 ω≈12.5 的临界阻尼（约 0.3 秒落稳），拉伸只在前 230ms 做完，到位时已经是正的，不会有到位后又抽一下的延迟感",
+    "播放卡只留一行歌词（当前这句），整块往下让开一行的高度，不再挤成两行",
+    "上一首 / 播放 / 下一首整组往右挪一点、彼此间距收紧",
+    "控制台框架整体缩了一档：宽 386、封面 48、播放键 44、圆角 24，横屏 322",
+    "左上角音源切换按钮保持放大后的尺寸"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.36/Huanhu-0.3.36-vc639.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.36/Huanhu-0.3.36-vc639.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.36-vc639.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.37/Huanhu-0.3.37-vc640.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.37/Huanhu-0.3.37-vc640.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.37-vc640.apk"
   ]
 }
