@@ -1,18 +1,18 @@
 {
-  "version": "0.3.42",
-  "versionCode": 645,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.42-vc645.apk",
-  "size": 19034376,
-  "sha256": "5ec372ba530697db840f341d3df422a03e057a63dfb014c374bf8ede612edc3f",
-  "publishedAt": "2026-12-13T11:55:00Z",
+  "version": "0.3.43",
+  "versionCode": 646,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.43-vc646.apk",
+  "size": 19035432,
+  "sha256": "6635ddb92b8bdb9444675bcfab23797216f09b770e4d65f5a1125471c022c831",
+  "publishedAt": "2026-12-13T12:20:00Z",
   "notes": [
-    "拖进度条时手指往下一挪，不再把播放卡拖走收起：这一手只用来找位置",
-    "卡片本体照旧，从封面或歌词处往下滑仍然收起",
-    "上一条保持：松手只跳一次、不暂停，拖动中没有快进声"
+    "点卡片上的歌词就能进播放页，卡片当场长满整屏、封面顺着飞到中间，换页藏在磨砂底下，是一段连续的运动",
+    "卡片右边那颗三杠去掉了，那一行只剩歌词和走带",
+    "上两条保持：拖进度条不误收起、松手只跳一次不暂停"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.42/Huanhu-0.3.42-vc645.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.42/Huanhu-0.3.42-vc645.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.42-vc645.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.43/Huanhu-0.3.43-vc646.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.43/Huanhu-0.3.43-vc646.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.43-vc646.apk"
   ]
 }
