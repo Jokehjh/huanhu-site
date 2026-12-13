@@ -1,18 +1,18 @@
 {
-  "version": "0.3.19",
-  "versionCode": 622,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.19-vc622.apk",
-  "size": 19030400,
-  "sha256": "b2b0a8bc72c608271c8d7e6e2cd6ea825df6f33d58fb17d8dbe7e6fda0122691",
-  "publishedAt": "2026-12-12T14:36:39Z",
+  "version": "0.3.20",
+  "versionCode": 623,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.20-vc623.apk",
+  "size": 19030404,
+  "sha256": "a011b476ab217a38d6bbf6de4d7206ed60b7e9b2180f21f0ee57af0213daa4fa",
+  "publishedAt": "2026-12-13T00:32:52Z",
   "notes": [
-    "登录窗口（横屏）不再贴着屏幕顶上，改成上下居中摆",
-    "竖屏登录窗口也收小了：高度跟着内容走，不再垫到撑满，同样居中",
-    "竖屏与横屏都只用 0.82 / 0.84 的等比缩放，排版一点没改"
+    "登录窗口在横屏、竖屏里都从正中往下挪了一点：横屏 20，竖屏 64",
+    "竖屏窗口也真的缩窄了（屏宽留出两侧 32），不再是一条占满宽度的大板子",
+    "版面内容、字号层次、配色都没有动"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.19/Huanhu-0.3.19-vc622.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.19/Huanhu-0.3.19-vc622.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.19-vc622.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.20/Huanhu-0.3.20-vc623.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.20/Huanhu-0.3.20-vc623.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.20-vc623.apk"
   ]
 }
