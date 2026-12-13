@@ -1,18 +1,18 @@
 {
-  "version": "0.3.43",
-  "versionCode": 646,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.43-vc646.apk",
-  "size": 19035432,
-  "sha256": "6635ddb92b8bdb9444675bcfab23797216f09b770e4d65f5a1125471c022c831",
-  "publishedAt": "2026-12-13T12:20:00Z",
+  "version": "0.3.44",
+  "versionCode": 647,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.44-vc647.apk",
+  "size": 19035500,
+  "sha256": "79c63ca2a9884a85ea6dc8f498033c3a5d5afb6a01103630fc9b96a0f07d6ce7",
+  "publishedAt": "2026-12-13T12:55:00Z",
   "notes": [
-    "点卡片上的歌词就能进播放页，卡片当场长满整屏、封面顺着飞到中间，换页藏在磨砂底下，是一段连续的运动",
-    "卡片右边那颗三杠去掉了，那一行只剩歌词和走带",
-    "上两条保持：拖进度条不误收起、松手只跳一次不暂停"
+    "点歌词进播放页换了新的走法：封面自己从卡片里放大铺满整屏，同一张图在下面糊成一片，播放页就在这片底色里长出来，接缝看不出来",
+    "去掉了上一版那块灰白卡板的长开动画",
+    "保持：三杠已删、拖进度条不误收起、松手只跳一次不暂停"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.43/Huanhu-0.3.43-vc646.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.43/Huanhu-0.3.43-vc646.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.43-vc646.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.44/Huanhu-0.3.44-vc647.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.44/Huanhu-0.3.44-vc647.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.44-vc647.apk"
   ]
 }
