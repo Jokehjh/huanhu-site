@@ -1,19 +1,19 @@
 {
-  "version": "0.3.38",
-  "versionCode": 641,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.38-vc641.apk",
-  "size": 19033808,
-  "sha256": "137613a1e16370f068222418bb7dda7921055b68fc1e5ba4d93e9f61ea576c8d",
-  "publishedAt": "2026-12-13T09:40:00Z",
+  "version": "0.3.39",
+  "versionCode": 642,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.39-vc642.apk",
+  "size": 19034272,
+  "sha256": "4f55fe44a90bc103cb38628be1983a2b44eb9edf5fa8aaf8a8df1f6a01d6f950",
+  "publishedAt": "2026-12-13T10:20:00Z",
   "notes": [
-    "换边的点法回来了，但画面上什么都不多：对面那一角留一块 56px 的透明落点，点一下圆盘就滑过去；点另一侧同理滑回来",
-    "横向甩动也还在：按住圆封面往左/往右甩同样换边，甩过 44px 或够快就认",
-    "圆盘自己吃掉横向手势（touch-action: none），背后卡片墙不会再把它当成翻页抢走",
-    "上一条保持：单行歌词、走带右移收紧、卡片缩一档、磨砂 38%/34%"
+    "打开设置窗口时，右下角那颗播放封面不再压在上面，直接不画",
+    "播放卡底部改成一行：左边这一句歌词，右边上一首 / 播放 / 下一首，和主人给的那张样子一致",
+    "磨砂玻璃里加了一层流动的水光：一道斜光每 7.5 秒缓缓扫过，两团软光点 11 秒错开漂移，只在合成层里动 transform",
+    "上一条保持：对面角留透明落点点击换边、横向甩动换边、单行歌词、卡片缩一档"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.38/Huanhu-0.3.38-vc641.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.38/Huanhu-0.3.38-vc641.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.38-vc641.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.39/Huanhu-0.3.39-vc642.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.39/Huanhu-0.3.39-vc642.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.39-vc642.apk"
   ]
 }
