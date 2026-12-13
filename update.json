@@ -1,18 +1,18 @@
 {
-  "version": "0.3.44",
-  "versionCode": 647,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.44-vc647.apk",
-  "size": 19035500,
-  "sha256": "79c63ca2a9884a85ea6dc8f498033c3a5d5afb6a01103630fc9b96a0f07d6ce7",
-  "publishedAt": "2026-12-13T12:55:00Z",
+  "version": "0.3.45",
+  "versionCode": 648,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.45-vc648.apk",
+  "size": 19034812,
+  "sha256": "2f77567e7b1a59cb537c5f9fd00ee34799332251524226b7aa771cd801987c49",
+  "publishedAt": "2026-12-13T13:25:00Z",
   "notes": [
-    "点歌词进播放页换了新的走法：封面自己从卡片里放大铺满整屏，同一张图在下面糊成一片，播放页就在这片底色里长出来，接缝看不出来",
-    "去掉了上一版那块灰白卡板的长开动画",
+    "点歌词进播放页改成一次纯淡入：先轻轻压一下底色（深色压近黑、浅色压暖白），页面在底下换好，再慢慢化开接上来",
+    "不再做封面放大那套，只动透明度，滑顺且不占资源",
     "保持：三杠已删、拖进度条不误收起、松手只跳一次不暂停"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.44/Huanhu-0.3.44-vc647.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.44/Huanhu-0.3.44-vc647.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.44-vc647.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.45/Huanhu-0.3.45-vc648.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.45/Huanhu-0.3.45-vc648.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.45-vc648.apk"
   ]
 }
