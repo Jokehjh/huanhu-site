@@ -1,18 +1,18 @@
 {
-  "version": "0.3.27",
-  "versionCode": 630,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.27-vc630.apk",
-  "size": 19030732,
-  "sha256": "e1555960729093f74107aaf10503c6cc1b1761e178127484a7b66d4064f6e8af",
-  "publishedAt": "2026-12-13T02:51:05Z",
+  "version": "0.3.28",
+  "versionCode": 631,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.28-vc631.apk",
+  "size": 19030932,
+  "sha256": "8bd8d0e54dddda084ed50c4319fee3f6b8db50ec90e90e7dbf0a7112a761c0d9",
+  "publishedAt": "2026-12-13T03:09:27Z",
   "notes": [
-    "歌单内页在横屏下卡片收小（约窗高三分之一），不再占掉大半屏",
-    "卡与卡之间的缝一起收紧，整片看起来是连在一起的",
-    "竖屏与桌面尺寸不变；拖动、点按、居中判定都没有动"
+    "歌名搬到封面的左下角，白边底下只留一行按钮：左边播放，右边加入队列",
+    "白边收细了，卡片高度固定成「封面 + 那一行按钮」，上下两张不会再叠在一起",
+    "横屏下卡片按窗高收小，卡与卡之间留出一样宽的一道缝，不挤也不散"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.27/Huanhu-0.3.27-vc630.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.27/Huanhu-0.3.27-vc630.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.27-vc630.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.28/Huanhu-0.3.28-vc631.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.28/Huanhu-0.3.28-vc631.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.28-vc631.apk"
   ]
 }
