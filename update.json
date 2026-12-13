@@ -1,18 +1,18 @@
 {
-  "version": "0.3.21",
-  "versionCode": 624,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.21-vc624.apk",
-  "size": 19030552,
-  "sha256": "4490d3f57d1b66a54a45628c94fbb9c0e56dce00b1b4d186340cb1656420c32b",
-  "publishedAt": "2026-12-13T01:04:06Z",
+  "version": "0.3.22",
+  "versionCode": 625,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.22-vc625.apk",
+  "size": 19030676,
+  "sha256": "dcf0c637f3d7db28955d6b49c5ffda1b4e0a8851703f780c3d80d3c587549915",
+  "publishedAt": "2026-12-13T01:18:54Z",
   "notes": [
-    "竖屏登录窗口里，二维码后面也有那几圈往外走的波纹了，和横屏一样",
-    "波纹的圆心跟着二维码这一块走，换平台、换扫码方式都在对的位置",
-    "尺寸和位置这一版没有动"
+    "歌单/专辑卡片去掉外面那圈白边白底，只剩封面本身",
+    "名字与副标压在封面左下角，底下一道浅渐变把字托住",
+    "横屏竖屏一致；排序、点按、切页的逻辑都没有动"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.21/Huanhu-0.3.21-vc624.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.21/Huanhu-0.3.21-vc624.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.21-vc624.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.22/Huanhu-0.3.22-vc625.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.22/Huanhu-0.3.22-vc625.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.22-vc625.apk"
   ]
 }
