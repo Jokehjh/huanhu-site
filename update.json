@@ -1,19 +1,18 @@
 {
-  "version": "0.3.40",
-  "versionCode": 643,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.40-vc643.apk",
-  "size": 19034380,
-  "sha256": "b07b62732ec6153bc65f33b49226bc2636502f9e4deabfc9e05ec0d7315a5f06",
-  "publishedAt": "2026-12-13T10:55:00Z",
+  "version": "0.3.41",
+  "versionCode": 644,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.41-vc644.apk",
+  "size": 19034332,
+  "sha256": "c7bfdb6d1c9e7a40c2d6d866fb2df47fbd72f790bfb105fb7be047725adade89",
+  "publishedAt": "2026-12-13T11:20:00Z",
   "notes": [
-    "拖进度条不再一路快进：手指按住的这段时间只改画面上的时间，播放器一次都不 seek，所以没有那串沙沙声",
-    "真拖起来（横向超过 6px）会先暂停，松手时跳一次到目标位置再接着播；只是点一下条上某处就直接跳，不暂停",
-    "两头的时间、剩余时间在拖动中实时跟着手指走，松手后不会回跳",
-    "上一条保持：设置窗口打开时隐藏播放封面、歌词与走带同行、玻璃里那层流动的水光"
+    "拖进度条松手后不再暂停：拖动中不 seek、也不碰播放状态，松手只跳一次，接着往下放",
+    "拖动时画面上的时间、剩余时间、滑块跟着手指走，松手不回跳",
+    "上一条保持：设置窗口打开时隐藏播放封面、歌词与走带同行、玻璃里的流动水光"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.40/Huanhu-0.3.40-vc643.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.40/Huanhu-0.3.40-vc643.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.40-vc643.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.41/Huanhu-0.3.41-vc644.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.41/Huanhu-0.3.41-vc644.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.41-vc644.apk"
   ]
 }
