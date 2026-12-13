@@ -1,18 +1,18 @@
 {
-  "version": "0.3.22",
-  "versionCode": 625,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.22-vc625.apk",
-  "size": 19030676,
-  "sha256": "dcf0c637f3d7db28955d6b49c5ffda1b4e0a8851703f780c3d80d3c587549915",
-  "publishedAt": "2026-12-13T01:18:54Z",
+  "version": "0.3.23",
+  "versionCode": 626,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.23-vc626.apk",
+  "size": 19030504,
+  "sha256": "41c69cb9226146d44f31e6b78e60f1b65f090ee1b17bb606c86f74bfba96c57c",
+  "publishedAt": "2026-12-13T01:28:53Z",
   "notes": [
-    "歌单/专辑卡片去掉外面那圈白边白底，只剩封面本身",
-    "名字与副标压在封面左下角，底下一道浅渐变把字托住",
-    "横屏竖屏一致；排序、点按、切页的逻辑都没有动"
+    "删掉滑轨下面那个「当前选中项」的大标题与副标（圈起来那一块）",
+    "滑轨底下那条灰色横条（横向滚动条）一并藏掉",
+    "横屏竖屏一致，选中的判定与点的逻辑没有动"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.22/Huanhu-0.3.22-vc625.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.22/Huanhu-0.3.22-vc625.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.22-vc625.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.23/Huanhu-0.3.23-vc626.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.23/Huanhu-0.3.23-vc626.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.23-vc626.apk"
   ]
 }
