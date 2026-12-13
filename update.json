@@ -1,18 +1,17 @@
 {
-  "version": "0.3.23",
-  "versionCode": 626,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.23-vc626.apk",
-  "size": 19030504,
-  "sha256": "41c69cb9226146d44f31e6b78e60f1b65f090ee1b17bb606c86f74bfba96c57c",
-  "publishedAt": "2026-12-13T01:28:53Z",
+  "version": "0.3.24",
+  "versionCode": 627,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.24-vc627.apk",
+  "size": 19030468,
+  "sha256": "a374d298c9bf8101336d1a168aa728be69a3a9d24e8cc8edcee63b36122beeee",
+  "publishedAt": "2026-12-13T01:42:25Z",
   "notes": [
-    "删掉滑轨下面那个「当前选中项」的大标题与副标（圈起来那一块）",
-    "滑轨底下那条灰色横条（横向滚动条）一并藏掉",
-    "横屏竖屏一致，选中的判定与点的逻辑没有动"
+    "首页在线页签里那个「全部」入口删掉了，只留歌单/电台/探索这几个类型",
+    "本地库与 Navidrome 那边的「全部」入口不受影响"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.23/Huanhu-0.3.23-vc626.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.23/Huanhu-0.3.23-vc626.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.23-vc626.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.24/Huanhu-0.3.24-vc627.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.24/Huanhu-0.3.24-vc627.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.24-vc627.apk"
   ]
 }
