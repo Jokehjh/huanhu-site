@@ -1,19 +1,20 @@
 {
-  "version": "0.3.32",
-  "versionCode": 635,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.32-vc635.apk",
-  "size": 19032644,
-  "sha256": "7f091fb466a5fbdf615077649b82dcd4d39a82ac87216cd1c6b78b94f77ed756",
-  "publishedAt": "2026-12-13T05:20:00Z",
+  "version": "0.3.33",
+  "versionCode": 636,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.33-vc636.apk",
+  "size": 19033068,
+  "sha256": "08041672d760edcefc0e512703787996da25d19c05e65dcb2dfca0328c94ccc5",
+  "publishedAt": "2026-12-13T05:56:00Z",
   "notes": [
-    "手机上的底部长胶囊（时间 + 进度 + 圆播放键）去掉了，右下角只留一颗当前歌曲的圆封面",
-    "点圆封面长出一张播放卡：封面、歌名、歌手、进度、上一首 / 播放 / 下一首，点卡片外的空白或收起箭头退回圆盘",
-    "圆盘和卡片的收放都带弹性动画；在播时圆盘外有一圈呼吸波纹",
-    "宽屏（窗口 ≥ 960）仍用原来那条胶囊，改动只落在手机档"
+    "手机上的播放控制台挪到屏幕最底下（横屏竖屏都靠底），不再顶在画面中间，横屏时也不会盖住页签",
+    "展开的播放卡按新的版式重排：进度条在最上面，下面是封面 + 歌名 + 歌手 / 专辑 + 菜单键，再下面是当前歌词与下一句，最底下是上一首 / 播放 / 下一首",
+    "卡片能做歌词显示；没有歌词时写「无可用歌词」",
+    "材质换成磨砂玻璃：半透明底 + 背景模糊，底下的封面会糊着透出来",
+    "收起/展开仍是弹性动画，另外加了往下拖动收起的做法；横屏卡片收窄，不再横到画面中间"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.32/Huanhu-0.3.32-vc635.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.32/Huanhu-0.3.32-vc635.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.32-vc635.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.33/Huanhu-0.3.33-vc636.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.33/Huanhu-0.3.33-vc636.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.33-vc636.apk"
   ]
 }
