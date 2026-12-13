@@ -1,20 +1,20 @@
 {
-  "version": "0.3.33",
-  "versionCode": 636,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.33-vc636.apk",
-  "size": 19033068,
-  "sha256": "08041672d760edcefc0e512703787996da25d19c05e65dcb2dfca0328c94ccc5",
-  "publishedAt": "2026-12-13T05:56:00Z",
+  "version": "0.3.34",
+  "versionCode": 637,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.34-vc637.apk",
+  "size": 19033156,
+  "sha256": "d06da5142763cd11d42c192d96db5ccb4792aae8817cb2a4b1dc7cd88e5f14bb",
+  "publishedAt": "2026-12-13T06:50:00Z",
   "notes": [
-    "手机上的播放控制台挪到屏幕最底下（横屏竖屏都靠底），不再顶在画面中间，横屏时也不会盖住页签",
-    "展开的播放卡按新的版式重排：进度条在最上面，下面是封面 + 歌名 + 歌手 / 专辑 + 菜单键，再下面是当前歌词与下一句，最底下是上一首 / 播放 / 下一首",
-    "卡片能做歌词显示；没有歌词时写「无可用歌词」",
-    "材质换成磨砂玻璃：半透明底 + 背景模糊，底下的封面会糊着透出来",
-    "收起/展开仍是弹性动画，另外加了往下拖动收起的做法；横屏卡片收窄，不再横到画面中间"
+    "播放卡真正贴到屏幕底边（挂到窗口最外层，不再被页面容器带偏），横屏竖屏一致",
+    "横屏时顶部那只「歌单」页签再往上提一档，不再压住中间那张封面的上沿",
+    "手机档右下角的空间留给播放圆盘：列表按钮整摞往上让开，不会被圆封面盖住",
+    "「定位到正在播放的歌」那颗按钮从网格右下角挪进播放卡（封面右边第一颗），按了先收回圆盘再定位",
+    "播放卡的材质仍是磨砂玻璃，展开时能透出底下的封面"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.33/Huanhu-0.3.33-vc636.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.33/Huanhu-0.3.33-vc636.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.33-vc636.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.34/Huanhu-0.3.34-vc637.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.34/Huanhu-0.3.34-vc637.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.34-vc637.apk"
   ]
 }
