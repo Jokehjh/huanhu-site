@@ -1,20 +1,20 @@
 {
-  "version": "0.3.34",
-  "versionCode": 637,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.34-vc637.apk",
-  "size": 19033156,
-  "sha256": "d06da5142763cd11d42c192d96db5ccb4792aae8817cb2a4b1dc7cd88e5f14bb",
-  "publishedAt": "2026-12-13T06:50:00Z",
+  "version": "0.3.35",
+  "versionCode": 638,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.35-vc638.apk",
+  "size": 19033168,
+  "sha256": "8f035c72e3b3f0328e1dcf767102653a30543f947467b70d61bfafda7b4870f6",
+  "publishedAt": "2026-12-13T06:58:00Z",
   "notes": [
-    "播放卡真正贴到屏幕底边（挂到窗口最外层，不再被页面容器带偏），横屏竖屏一致",
-    "横屏时顶部那只「歌单」页签再往上提一档，不再压住中间那张封面的上沿",
-    "手机档右下角的空间留给播放圆盘：列表按钮整摞往上让开，不会被圆封面盖住",
-    "「定位到正在播放的歌」那颗按钮从网格右下角挪进播放卡（封面右边第一颗），按了先收回圆盘再定位",
-    "播放卡的材质仍是磨砂玻璃，展开时能透出底下的封面"
+    "播放卡真正贴住屏幕底边（挂到窗口最外层，不再被页面容器带偏），横屏竖屏一致",
+    "横屏时顶部那只「歌单」页签再往上提一档，不再压住中间封面的上沿",
+    "手机档右下角整块让给播放圆盘：列表按钮往上让开，不会被圆封面盖住",
+    "「定位到正在播放的歌」挪进播放卡（封面右边第一颗），按下先收回圆盘再定位",
+    "磨砂再透一档：白底 38% / 深底 34%，模糊加到 32px，底下的封面透得更明显，字仍是实色"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.34/Huanhu-0.3.34-vc637.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.34/Huanhu-0.3.34-vc637.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.34-vc637.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.35/Huanhu-0.3.35-vc638.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.35/Huanhu-0.3.35-vc638.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.35-vc638.apk"
   ]
 }
