@@ -1,18 +1,19 @@
 {
-  "version": "0.3.31",
-  "versionCode": 634,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.31-vc634.apk",
-  "size": 19030772,
-  "sha256": "a8e685b7dd4a8db811dae22a98b8eb3ad067971753d5877cefbe9d3d2969a5e2",
-  "publishedAt": "2026-12-13T04:05:54Z",
+  "version": "0.3.32",
+  "versionCode": 635,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.32-vc635.apk",
+  "size": 19032644,
+  "sha256": "7f091fb466a5fbdf615077649b82dcd4d39a82ac87216cd1c6b78b94f77ed756",
+  "publishedAt": "2026-12-13T05:20:00Z",
   "notes": [
-    "修掉从别的页面退回歌单时偶发一片空白（只在边上露出一张卡）的问题",
-    "容器尺寸量出来之后会按当前那张重新落位、并重算可见卡片；真算空了也会立刻补算",
-    "封面歌名、白边下的两颗粒按钮、卡片定高都保持 0.3.30 的样子"
+    "手机上的底部长胶囊（时间 + 进度 + 圆播放键）去掉了，右下角只留一颗当前歌曲的圆封面",
+    "点圆封面长出一张播放卡：封面、歌名、歌手、进度、上一首 / 播放 / 下一首，点卡片外的空白或收起箭头退回圆盘",
+    "圆盘和卡片的收放都带弹性动画；在播时圆盘外有一圈呼吸波纹",
+    "宽屏（窗口 ≥ 960）仍用原来那条胶囊，改动只落在手机档"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.31/Huanhu-0.3.31-vc634.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.31/Huanhu-0.3.31-vc634.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.31-vc634.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.32/Huanhu-0.3.32-vc635.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.32/Huanhu-0.3.32-vc635.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.32-vc635.apk"
   ]
 }
