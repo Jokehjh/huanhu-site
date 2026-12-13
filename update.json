@@ -1,17 +1,17 @@
 {
-  "version": "0.3.25",
-  "versionCode": 628,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.25-vc628.apk",
-  "size": 19030380,
-  "sha256": "5ba6ab88acb5b0088fbaba1e8623aa23112c85ac009c2e061064c911b1e01fa8",
-  "publishedAt": "2026-12-13T02:17:10Z",
+  "version": "0.3.26",
+  "versionCode": 629,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.26-vc629.apk",
+  "size": 19030656,
+  "sha256": "c5522f9ab1a07ba6d3fa6aa0d2c958a0808f51eb9f785c540d2a7c6f4becb7e9",
+  "publishedAt": "2026-12-13T02:34:19Z",
   "notes": [
-    "横屏下歌单封面按窗高收小（约窗高四成），不再顶满上下、也不再压到顶部页签",
-    "竖屏与桌面尺寸不变；滑动、吸附、点按都没有动"
+    "横屏时歌单/电台/探索那一排页签整条上移 56px，落到页头搜索、齿轮同一行",
+    "竖屏与桌面位置不变"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.25/Huanhu-0.3.25-vc628.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.25/Huanhu-0.3.25-vc628.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.25-vc628.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.26/Huanhu-0.3.26-vc629.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.26/Huanhu-0.3.26-vc629.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.26-vc629.apk"
   ]
 }
