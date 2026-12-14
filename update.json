@@ -1,18 +1,18 @@
 {
-  "version": "0.3.48",
-  "versionCode": 651,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.48-vc651.apk",
-  "size": 19410714,
-  "sha256": "e2103ffa2a298bc9fd8504852f98fe6d112f17f95ea5908e94c9e074f129a082",
-  "publishedAt": "2026-12-14T00:16:57Z",
+  "version": "0.3.49",
+  "versionCode": 652,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.49-vc652.apk",
+  "size": 19410578,
+  "sha256": "e8ab5e82fada99660c598d45665011a94aab477b6b6e849bcdb59bf1cdc2d7f3",
+  "publishedAt": "2026-12-14T00:35:29Z",
   "notes": [
-    "头像右下角那颗平台记号去掉外面那圈白边，看图标的蓝底直接贴照片",
-    "登录窗选中平台的那一条不再被右上角一片色晕压脏（窄屏不铺，宽屏改用图标自己的底色）",
-    "酷狗、网易云、QQ 音乐三张图标重做：去掉方形接缝、抹平压缩块，小尺寸下不再有格子线"
+    "把登录窗右上角那层平台色晕按原样恢复了（0.3.48 里我误删）",
+    "真正的问题修掉：手机竖屏平台那一排，选中那一条的灰底不再比按钮大、不再往上往右凸出去，图标和文字整条都在里面",
+    "平台图标（酷狗/网易云/QQ 音乐）保持上一版：没有方形接缝、没有格子线；头像角标不再带白边"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.48/Huanhu-0.3.48-vc651.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.48/Huanhu-0.3.48-vc651.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.48-vc651.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.49/Huanhu-0.3.49-vc652.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.49/Huanhu-0.3.49-vc652.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.49-vc652.apk"
   ]
 }
