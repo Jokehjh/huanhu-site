@@ -1,20 +1,19 @@
 {
-  "version": "0.3.66",
-  "versionCode": 669,
-  "apk": "Huanhu-0.3.66-vc669.apk",
-  "size": 19426140,
-  "sha256": "c60f6dde3790ddf56ec1b8f4783e0caa0dfdbe171edb670d06e4311af5d8942d",
+  "version": "0.3.67",
+  "versionCode": 670,
+  "apk": "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.67/Huanhu-0.3.67-vc670.apk",
+  "size": 19426100,
+  "sha256": "99fa2436c2d1bfe56f8d428588f2d7ece59e4a930c9a0204cf6483d7cd1277cd",
   "publishedAt": "2026-12-14T00:00:00+08:00",
   "notes": [
-    "播放队列面板的玻璃底料和底下播放条用同一份定义，颜色、透明度、水光流动完全一致，不再是“一块磨砂一块纯白”",
-    "面板底料里加了一层极淡的冷调，压在浅色壁纸或亮色海报上也还是那个玻璃色，不会糊成白纸",
-    "按住队列里任意一首：整行一起轻轻压下去，封面、歌名、歌手、右侧 × 同步缩放，不再是只有文字在动",
-    "横屏下播放条换到左边，队列面板自动挪到右边那片空地，不再盖住播放条",
-    "队列行内多余的“下一首播放”图标和右侧灰色滚动条已去掉"
+    "更新检查改成七条通道并行：jsDelivr 的三个入口（含国内加速域名）、ghfast 反代、官网、GitHub 发布，一条通就能查到新版，不会再“连不上更新服务器”",
+    "安装包主下载地址换到国内能通的 ghfast 反代，jsDelivr、gh-proxy、官网三条做备用，六路并行分段下，哪条慢就换",
+    "队列面板与播放条同料玻璃（上一版已修），这一版只动更新链路"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.66/Huanhu-0.3.66-vc669.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.66/Huanhu-0.3.66-vc669.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/Huanhu-Android@v0.3.66/Huanhu-0.3.66-vc669.apk"
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.67/Huanhu-0.3.67-vc670.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/Huanhu-Android@v0.3.67/Huanhu-0.3.67-vc670.apk",
+    "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.67-vc670.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.67/Huanhu-0.3.67-vc670.apk"
   ]
 }
