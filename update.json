@@ -1,7 +1,7 @@
 {
   "version": "0.3.73",
   "versionCode": 676,
-  "apk": "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.73/Huanhu-0.3.73-vc676.apk",
+  "apk": "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.73/Huanhu-0.3.73-vc676.apk",
   "size": 19427348,
   "sha256": "b2561aab30a7603e5ed75e1a667aeb03d098240b3315c055dc503ee6a1ebc37a",
   "publishedAt": "2026-12-15T10:20:00+08:00",
@@ -12,7 +12,7 @@
     "优化 定位：一下就把正在播放的那一行滚到面板中间"
   ],
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.73/Huanhu-0.3.73-vc676.apk",
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.73/Huanhu-0.3.73-vc676.apk",
     "https://ghproxy.net/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.73/Huanhu-0.3.73-vc676.apk",
     "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.73-vc676.apk",
     "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.73/Huanhu-0.3.73-vc676.apk"
