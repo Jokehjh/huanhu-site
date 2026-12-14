@@ -1,20 +1,18 @@
 {
-  "version": "0.3.57",
-  "versionCode": 660,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.57-vc660.apk",
-  "size": 19668147,
-  "sha256": "4d591fdb0ac6f7ca27055af051ec8054d114dbd8857cf62d24998767e7a99954",
-  "publishedAt": "2026-12-14T06:05:00Z",
+  "version": "0.3.58",
+  "versionCode": 661,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.58-vc661.apk",
+  "size": 19668259,
+  "sha256": "e0c12543d97587eba29aa294ed26845aecf4c2f16163484bc0966ef83cbe92f9",
+  "publishedAt": "2026-12-14T06:10:00Z",
   "notes": [
-    "「歌单」页的 3D 唱片书架整体放大一档，整排往下让一点，两片之间的间隙收窄一半",
-    "去掉唱片上的模糊：不再糊成一团灰，盘面回到干净的纯黑，远近层次改用大小、明暗和透视表现",
-    "周边唱片随距离更快收小、稍微变淡，一眼能看出谁在最前面",
-    "修复从歌曲页返回歌单页的卡顿：返回时唱片第一帧就是斜插好的样子，不再先出一张圆封面再套唱片",
-    "顺带整轮优化：姿态改成同步落位、去掉逐帧滤镜、悬停与展开互不抢动画"
+    "「歌单」页回到方形封面卡：整块封面圆角铺满，歌单名和类型压在左下角，左右两张按距离缩小、压暗",
+    "撤掉 3D 唱片书架（唱片、斜插、景深那套只在打开 shelf3d 时才走，代码留着，随时能切回去）",
+    "这一页的尺寸、间距、下移回到原档，横屏矮窗的落影防裁切修正继续保留"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.57/Huanhu-0.3.57-vc660.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.57/Huanhu-0.3.57-vc660.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.57-vc660.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.58/Huanhu-0.3.58-vc661.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.58/Huanhu-0.3.58-vc661.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.58-vc661.apk"
   ]
 }
