@@ -1,18 +1,18 @@
 {
-  "version": "0.3.60",
-  "versionCode": 663,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.60-vc663.apk",
-  "size": 19424088,
-  "sha256": "d9c3f1a2df9a80eb3a69edec459526436b3a0ccf88785b771e933faae7d5376a",
-  "publishedAt": "2026-12-14T09:20:00Z",
+  "version": "0.3.61",
+  "versionCode": 664,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.61-vc664.apk",
+  "size": 19424108,
+  "sha256": "82e81cd696c02be4bda400d9c282327ec64dbb363212d71fad6913357be7ab76",
+  "publishedAt": "2026-12-14T09:23:10Z",
   "notes": [
-    "设置 → 播放页新增「播放条居中展开」：打开后不管圆钮停在哪一边，点开都是居中的播放条",
-    "收起时圆钮照旧回到握持的那一侧贴边，记边不变",
-    "默认关闭，行为与之前一致"
+    "手机档播放卡：歌名右边新增「列表」按钮，与网格页右下角那颗同一套图标，点开就是当前播放队列（可搜索、点一首直接播）",
+    "队列按钮在卡片张开时出现，点它先收回卡片，不会压在队列上",
+    "Personal FM 里不出现这颗按钮（电台的下一首由它自己排）"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.60/Huanhu-0.3.60-vc663.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.60/Huanhu-0.3.60-vc663.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.60-vc663.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.61/Huanhu-0.3.61-vc664.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.61/Huanhu-0.3.61-vc664.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.61-vc664.apk"
   ]
 }
