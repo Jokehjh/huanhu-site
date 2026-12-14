@@ -1,18 +1,18 @@
 {
-  "version": "0.3.50",
-  "versionCode": 653,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.50-vc653.apk",
-  "size": 19436680,
-  "sha256": "fb219042ca89608b0ac44f291a95fc22cd35d9a3b609e3c50d3d19c4efa53c34",
-  "publishedAt": "2026-12-14T00:55:38Z",
+  "version": "0.3.51",
+  "versionCode": 654,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.51-vc654.apk",
+  "size": 19430704,
+  "sha256": "df0edb3ee9d325122d5c1698d72dfc81040956c81afa00ac20a5dabec2e96aae",
+  "publishedAt": "2026-12-14T01:32:18Z",
   "notes": [
-    "登录窗的「QQ 扫码 / 微信扫码」换成真图：QQ 企鹅、微信绿方块",
-    "点播放卡上的上一首/下一首，卡片不再收起，停在那儿换歌",
-    "保持：平台图标无接缝无格子线、头像角标无白边、选中条灰底与按钮对齐"
+    "设置里跟底部胶囊条有关的全删了：界面与歌单页里的「尺寸与位置」（播放条大小、播放条宽度）和「自动隐藏」（空闲自动隐藏）整组不再出现",
+    "这两组的词条、页面文件、并页配置一起清掉，搜索设置里也搜不到了",
+    "保持：扫码方式真图、点上一首/下一首不收起播放卡、平台图标与角标细节"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.50/Huanhu-0.3.50-vc653.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.50/Huanhu-0.3.50-vc653.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.50-vc653.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.51/Huanhu-0.3.51-vc654.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.51/Huanhu-0.3.51-vc654.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.51-vc654.apk"
   ]
 }
