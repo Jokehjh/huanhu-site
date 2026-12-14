@@ -1,18 +1,20 @@
 {
-  "version": "0.3.51",
-  "versionCode": 654,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.51-vc654.apk",
-  "size": 19430704,
-  "sha256": "df0edb3ee9d325122d5c1698d72dfc81040956c81afa00ac20a5dabec2e96aae",
-  "publishedAt": "2026-12-14T01:32:18Z",
+  "version": "0.3.52",
+  "versionCode": 655,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.52-vc655.apk",
+  "size": 19431224,
+  "sha256": "5328047e8d74d9d33eee9abf12f7c505c72d900a44f7b3696527cc46a6b9a7f3",
+  "publishedAt": "2026-12-14T01:59:19Z",
   "notes": [
-    "设置里跟底部胶囊条有关的全删了：界面与歌单页里的「尺寸与位置」（播放条大小、播放条宽度）和「自动隐藏」（空闲自动隐藏）整组不再出现",
-    "这两组的词条、页面文件、并页配置一起清掉，搜索设置里也搜不到了",
-    "保持：扫码方式真图、点上一首/下一首不收起播放卡、平台图标与角标细节"
+    "首页歌单卡换成黑胶唱片：深色盘面、细密同心纹、外圈圆边加淡投影",
+    "封面缩进唱片中心圆标里，圆标带一圈细亮边",
+    "歌单名字和副标（歌单/曲目数）压在盘面左下角，仍在唱片圈内，白字加淡投影，深浅主题都能读",
+    "只换歌单卡；专辑、歌手、文件夹、电台卡仍是一张封面",
+    "保持：设置里已无胶囊条相关项、扫码方式真图、点上一首/下一首不收起播放卡"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.51/Huanhu-0.3.51-vc654.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.51/Huanhu-0.3.51-vc654.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.51-vc654.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.52/Huanhu-0.3.52-vc655.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.52/Huanhu-0.3.52-vc655.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.52-vc655.apk"
   ]
 }
