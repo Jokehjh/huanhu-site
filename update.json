@@ -1,18 +1,18 @@
 {
-  "version": "0.3.49",
-  "versionCode": 652,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.49-vc652.apk",
-  "size": 19410578,
-  "sha256": "e8ab5e82fada99660c598d45665011a94aab477b6b6e849bcdb59bf1cdc2d7f3",
-  "publishedAt": "2026-12-14T00:35:29Z",
+  "version": "0.3.50",
+  "versionCode": 653,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.50-vc653.apk",
+  "size": 19436680,
+  "sha256": "fb219042ca89608b0ac44f291a95fc22cd35d9a3b609e3c50d3d19c4efa53c34",
+  "publishedAt": "2026-12-14T00:55:38Z",
   "notes": [
-    "把登录窗右上角那层平台色晕按原样恢复了（0.3.48 里我误删）",
-    "真正的问题修掉：手机竖屏平台那一排，选中那一条的灰底不再比按钮大、不再往上往右凸出去，图标和文字整条都在里面",
-    "平台图标（酷狗/网易云/QQ 音乐）保持上一版：没有方形接缝、没有格子线；头像角标不再带白边"
+    "登录窗的「QQ 扫码 / 微信扫码」换成真图：QQ 企鹅、微信绿方块",
+    "点播放卡上的上一首/下一首，卡片不再收起，停在那儿换歌",
+    "保持：平台图标无接缝无格子线、头像角标无白边、选中条灰底与按钮对齐"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.49/Huanhu-0.3.49-vc652.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.49/Huanhu-0.3.49-vc652.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.49-vc652.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.50/Huanhu-0.3.50-vc653.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.50/Huanhu-0.3.50-vc653.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.50-vc653.apk"
   ]
 }
