@@ -1,20 +1,20 @@
 {
-  "version": "0.3.52",
-  "versionCode": 655,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.52-vc655.apk",
-  "size": 19431224,
-  "sha256": "5328047e8d74d9d33eee9abf12f7c505c72d900a44f7b3696527cc46a6b9a7f3",
-  "publishedAt": "2026-12-14T01:59:19Z",
+  "version": "0.3.53",
+  "versionCode": 656,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.53-vc656.apk",
+  "size": 19639023,
+  "sha256": "4222c85da5278ac3a18f9925299128147be74caab1e1ed60889343c16268e7a6",
+  "publishedAt": "2026-12-14T02:18:58Z",
   "notes": [
-    "首页歌单卡换成黑胶唱片：深色盘面、细密同心纹、外圈圆边加淡投影",
-    "封面缩进唱片中心圆标里，圆标带一圈细亮边",
-    "歌单名字和副标（歌单/曲目数）压在盘面左下角，仍在唱片圈内，白字加淡投影，深浅主题都能读",
-    "只换歌单卡；专辑、歌手、文件夹、电台卡仍是一张封面",
-    "保持：设置里已无胶囊条相关项、扫码方式真图、点上一首/下一首不收起播放卡"
+    "歌单卡改成整张圆形黑胶：外面那个方框、底板去掉了，卡片本身就是一张唱片",
+    "盘面按实物重做：细密同心纹、右上与左下两瓣缎面光泽、标签外一圈深色静音区带三道过渡纹、边缘一道细亮唇",
+    "封面缩进中心圆标（占直径四成），圆标边一圈细暗线",
+    "歌单名和副标印在圆标下方、横排居中，仍在唱片圈内",
+    "只换歌单卡；专辑、歌手、文件夹、电台卡照旧"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.52/Huanhu-0.3.52-vc655.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.52/Huanhu-0.3.52-vc655.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.52-vc655.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.53/Huanhu-0.3.53-vc656.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.53/Huanhu-0.3.53-vc656.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.53-vc656.apk"
   ]
 }
