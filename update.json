@@ -1,19 +1,22 @@
 {
-  "version": "0.3.67",
-  "versionCode": 670,
-  "apk": "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.67/Huanhu-0.3.67-vc670.apk",
-  "size": 19426100,
-  "sha256": "99fa2436c2d1bfe56f8d428588f2d7ece59e4a930c9a0204cf6483d7cd1277cd",
+  "version": "0.3.68",
+  "versionCode": 671,
+  "apk": "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.68/Huanhu-0.3.68-vc671.apk",
+  "size": 19426536,
+  "sha256": "995f009fbc8ff827f985c88c9e6ce52bee117040b7f33f6c2fdbe7b3aeb76f77",
   "publishedAt": "2026-12-14T00:00:00+08:00",
   "notes": [
-    "更新检查改成七条通道并行：jsDelivr 的三个入口（含国内加速域名）、ghfast 反代、官网、GitHub 发布，一条通就能查到新版，不会再“连不上更新服务器”",
-    "安装包主下载地址换到国内能通的 ghfast 反代，jsDelivr、gh-proxy、官网三条做备用，六路并行分段下，哪条慢就换",
-    "队列面板与播放条同料玻璃（上一版已修），这一版只动更新链路"
+    "优化 播放队列面板换成更通透的磨砂玻璃，和底部播放条同一种材质",
+    "新增 播放队列里的水流效果，水光会缓慢扫过面板",
+    "修复 横屏时播放条移到左边后，播放队列没有跟着去右边",
+    "修复 按住队列里的歌曲时只有歌名会动，封面和删除按钮不动",
+    "优化 检查更新改成多条线路同时读取，国内网络也能查到新版",
+    "修复 部分网络下检查更新提示“连不上更新服务器”"
   ],
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.67/Huanhu-0.3.67-vc670.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/Huanhu-Android@v0.3.67/Huanhu-0.3.67-vc670.apk",
-    "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.67-vc670.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.67/Huanhu-0.3.67-vc670.apk"
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.68/Huanhu-0.3.68-vc671.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/Huanhu-Android@v0.3.68/Huanhu-0.3.68-vc671.apk",
+    "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.68-vc671.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.68/Huanhu-0.3.68-vc671.apk"
   ]
 }
