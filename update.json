@@ -1,18 +1,20 @@
 {
-  "version": "0.3.58",
-  "versionCode": 661,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.58-vc661.apk",
-  "size": 19668259,
-  "sha256": "e0c12543d97587eba29aa294ed26845aecf4c2f16163484bc0966ef83cbe92f9",
-  "publishedAt": "2026-12-14T06:10:00Z",
+  "version": "0.3.59",
+  "versionCode": 662,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.59-vc662.apk",
+  "size": 19422512,
+  "sha256": "17a14b5ab20f6523e1ddade145872cd609170093f63b8b4b99356c2c65259b25",
+  "publishedAt": "2026-12-14T08:10:00Z",
   "notes": [
-    "「歌单」页回到方形封面卡：整块封面圆角铺满，歌单名和类型压在左下角，左右两张按距离缩小、压暗",
-    "撤掉 3D 唱片书架（唱片、斜插、景深那套只在打开 shelf3d 时才走，代码留着，随时能切回去）",
-    "这一页的尺寸、间距、下移回到原档，横屏矮窗的落影防裁切修正继续保留"
+    "3D 唱片书架那套代码整段删掉：gsap、姿态层、斜插透视、黑胶分支一起清出仓库，「歌单」页就是方形封面卡",
+    "设置里按截图清掉一批：资料库界面（Bravais 墙面）、顶部胶囊入口、探索页签、记住主页卡片位置、正方形卡片、恢复默认衰减",
+    "播放页去掉「留在原处」、性能优先、自定义叠色与叠色强度、只显示播放序号，整块「控制栏」和「播放页界面」折叠组也拿掉",
+    "播放与歌词页去掉浏览器混音说明、歌曲缓存提示、表现模式、当前播放声卡",
+    "关于页新增 QQ 官方频道：pd37899532"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.58/Huanhu-0.3.58-vc661.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.58/Huanhu-0.3.58-vc661.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.58-vc661.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.59/Huanhu-0.3.59-vc662.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.59/Huanhu-0.3.59-vc662.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.59-vc662.apk"
   ]
 }
