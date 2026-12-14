@@ -1,20 +1,19 @@
 {
-  "version": "0.3.71",
-  "versionCode": 674,
-  "apk": "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.71/Huanhu-0.3.71-vc674.apk",
-  "size": 19425912,
-  "sha256": "8e7d6504045bfb479df1c3443391bbc1ca518dc558d98c1ad98492a7d549a1c8",
-  "publishedAt": "2026-12-14T22:32:21+08:00",
+  "version": "0.3.72",
+  "versionCode": 675,
+  "apk": "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.72/Huanhu-0.3.72-vc675.apk",
+  "size": 19426024,
+  "sha256": "48024104abf7f83f73377ccacabeb332e3776dc6c44bedc96ea6120be68fe8e0",
+  "publishedAt": "2026-12-14T23:10:00+08:00",
   "notes": [
-    "新增 播放队列每一行都支持「喜欢」和「收藏到歌单」",
-    "修复 打开播放队列时页面抽搐、抖动的问题",
-    "优化 播放队列面板更透更模糊，水流光效已彻底去掉",
-    "优化 队列面板改为淡入淡出，开合更顺滑、更省电"
+    "修复 版本更新下载失败的问题，主地址不通时自动换备用地址继续下",
+    "修复 下载完成后不校验安装包完整性的问题",
+    "优化 更新包分段并发下载，多个下载源同时出力，速度更稳"
   ],
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.71/Huanhu-0.3.71-vc674.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/Huanhu-Android@v0.3.71/Huanhu-0.3.71-vc674.apk",
-    "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.71-vc674.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.71/Huanhu-0.3.71-vc674.apk"
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.72/Huanhu-0.3.72-vc675.apk",
+    "https://ghproxy.net/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.72/Huanhu-0.3.72-vc675.apk",
+    "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.72-vc675.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.72/Huanhu-0.3.72-vc675.apk"
   ]
 }
