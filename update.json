@@ -1,19 +1,21 @@
 {
-  "version": "0.3.55",
-  "versionCode": 658,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.55-vc658.apk",
-  "size": 19639287,
-  "sha256": "67bd4ddc2e6e0b60a2f608510868abad14a43d785afb4861c843466dfcc9ee35",
-  "publishedAt": "2026-12-14T03:55:00Z",
+  "version": "0.3.56",
+  "versionCode": 659,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.56-vc659.apk",
+  "size": 19667971,
+  "sha256": "1b9250be70b41eed10e992f0029ef5bacf95781759f07f043130a9dcf1a6b48d",
+  "publishedAt": "2026-12-14T04:35:00Z",
   "notes": [
-    "横屏时整排唱片整体下移一点，不再挤在页签下面",
-    "修掉唱片正下方那道横向硬边：黑胶的落影原来伸出了横向滚动框，被容器底边齐着一条直线切掉，看着像背景上多了一道缝",
-    "落影按框里剩下的空间自动收放：空间够就用原来那层大漫射，空间紧就换薄影，边缘始终是圆的",
-    "横屏矮窗里封面按框高反算，给影子留足位置；方形卡（专辑/歌手）在矮窗里同样换薄影"
+    "「歌单」页换成 3D 唱片书架：整排唱片像书一样斜插着（倾斜、压暗、轻虚化），正中那张稍立起来",
+    "点一张唱片，它飞到正中展平放大（带回弹），其余转得更侧、缩小、往后推",
+    "已经在正中的那张再点一次＝进入歌单（沿用原来的两次点击）",
+    "点空白、滚轮、拖动、Esc 都能把唱片收回书架",
+    "悬停时唱片微微转正、向前浮起一点，鼠标/触屏都有反馈",
+    "动画走 GSAP（back.out 回弹 + power2 平滑），换数据源、切页签自动归位"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.55/Huanhu-0.3.55-vc658.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.55/Huanhu-0.3.55-vc658.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.55-vc658.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.56/Huanhu-0.3.56-vc659.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.56/Huanhu-0.3.56-vc659.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.56-vc659.apk"
   ]
 }
