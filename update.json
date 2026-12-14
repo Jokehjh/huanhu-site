@@ -1,19 +1,20 @@
 {
-  "version": "0.3.70",
-  "versionCode": 673,
-  "apk": "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.70/Huanhu-0.3.70-vc673.apk",
-  "size": 19425600,
-  "sha256": "dae0072d8e9bd095101ef83910124f86ef7173c172c81daef0cd14bc48b9ed40",
-  "publishedAt": "2026-12-14T00:00:00+08:00",
+  "version": "0.3.71",
+  "versionCode": 674,
+  "apk": "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.71/Huanhu-0.3.71-vc674.apk",
+  "size": 19425912,
+  "sha256": "8e7d6504045bfb479df1c3443391bbc1ca518dc558d98c1ad98492a7d549a1c8",
+  "publishedAt": "2026-12-14T22:32:21+08:00",
   "notes": [
-    "优化 播放条和播放队列里的水流动效已全部去掉，只保留模糊和通透的玻璃质感",
-    "修复 点开播放队列后播放条和页面会抖一下、抽搐的问题",
-    "优化 播放队列改为淡入淡出，不再缩放位移，开合更稳更省电"
+    "新增 播放队列每一行都支持「喜欢」和「收藏到歌单」",
+    "修复 打开播放队列时页面抽搐、抖动的问题",
+    "优化 播放队列面板更透更模糊，水流光效已彻底去掉",
+    "优化 队列面板改为淡入淡出，开合更顺滑、更省电"
   ],
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.70/Huanhu-0.3.70-vc673.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/Huanhu-Android@v0.3.70/Huanhu-0.3.70-vc673.apk",
-    "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.70-vc673.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.70/Huanhu-0.3.70-vc673.apk"
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.71/Huanhu-0.3.71-vc674.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/Huanhu-Android@v0.3.71/Huanhu-0.3.71-vc674.apk",
+    "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.71-vc674.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.71/Huanhu-0.3.71-vc674.apk"
   ]
 }
