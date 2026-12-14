@@ -1,19 +1,20 @@
 {
-  "version": "0.3.72",
-  "versionCode": 675,
-  "apk": "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.72/Huanhu-0.3.72-vc675.apk",
-  "size": 19426024,
-  "sha256": "48024104abf7f83f73377ccacabeb332e3776dc6c44bedc96ea6120be68fe8e0",
-  "publishedAt": "2026-12-14T23:10:00+08:00",
+  "version": "0.3.73",
+  "versionCode": 676,
+  "apk": "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.73/Huanhu-0.3.73-vc676.apk",
+  "size": 19427348,
+  "sha256": "b2561aab30a7603e5ed75e1a667aeb03d098240b3315c055dc503ee6a1ebc37a",
+  "publishedAt": "2026-12-15T10:20:00+08:00",
   "notes": [
-    "修复 版本更新下载失败的问题，主地址不通时自动换备用地址继续下",
-    "修复 下载完成后不校验安装包完整性的问题",
-    "优化 更新包分段并发下载，多个下载源同时出力，速度更稳"
+    "新增 播放队列面板顶部一排快捷按钮：历史、下载、循环、定位",
+    "新增 播放历史：面板里直接看最近播放，点一首就播",
+    "新增 下载：把正在播放的在线歌曲存到本地，断网也能听",
+    "优化 定位：一下就把正在播放的那一行滚到面板中间"
   ],
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.72/Huanhu-0.3.72-vc675.apk",
-    "https://ghproxy.net/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.72/Huanhu-0.3.72-vc675.apk",
-    "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.72-vc675.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.72/Huanhu-0.3.72-vc675.apk"
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.73/Huanhu-0.3.73-vc676.apk",
+    "https://ghproxy.net/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.73/Huanhu-0.3.73-vc676.apk",
+    "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.73-vc676.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.73/Huanhu-0.3.73-vc676.apk"
   ]
 }
