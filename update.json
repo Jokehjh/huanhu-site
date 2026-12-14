@@ -1,20 +1,19 @@
 {
-  "version": "0.3.53",
-  "versionCode": 656,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.53-vc656.apk",
-  "size": 19639023,
-  "sha256": "4222c85da5278ac3a18f9925299128147be74caab1e1ed60889343c16268e7a6",
-  "publishedAt": "2026-12-14T02:18:58Z",
+  "version": "0.3.54",
+  "versionCode": 657,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.54-vc657.apk",
+  "size": 19639263,
+  "sha256": "f4d07616ef1b55c0308255d5ce504d1ef1aea4c150f412c49eb7a331de1de815",
+  "publishedAt": "2026-12-14T02:39:59Z",
   "notes": [
-    "歌单卡改成整张圆形黑胶：外面那个方框、底板去掉了，卡片本身就是一张唱片",
-    "盘面按实物重做：细密同心纹、右上与左下两瓣缎面光泽、标签外一圈深色静音区带三道过渡纹、边缘一道细亮唇",
-    "封面缩进中心圆标（占直径四成），圆标边一圈细暗线",
-    "歌单名和副标印在圆标下方、横排居中，仍在唱片圈内",
-    "只换歌单卡；专辑、歌手、文件夹、电台卡照旧"
+    "「音乐云盘」这类集合卡也统一成黑胶唱片，不会再冒出一张方形封面",
+    "修掉转场时冒出来的方形边框：唱片卡不再被当作「卡片框」，飞行中的封面改成从中心圆标起飞，不再是整块方形",
+    "歌单名和副标移到封面上面：压在中心圆标里、带一层压暗把字托住，仍在唱片圈内",
+    "圆标放大到直径四成六，字号随卡片大小缩放"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.53/Huanhu-0.3.53-vc656.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.53/Huanhu-0.3.53-vc656.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.53-vc656.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.54/Huanhu-0.3.54-vc657.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.54/Huanhu-0.3.54-vc657.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.54-vc657.apk"
   ]
 }
