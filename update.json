@@ -1,18 +1,18 @@
 {
-  "version": "0.3.63",
-  "versionCode": 666,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.63-vc666.apk",
-  "size": 19425828,
-  "sha256": "82fdf2307cbec57d487303061615e8b8ea381e796cf31d08749ce9aba66bb257",
-  "publishedAt": "2026-12-14T10:30:17Z",
+  "version": "0.3.64",
+  "versionCode": 667,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.64-vc667.apk",
+  "size": 19426544,
+  "sha256": "fc230da1616fb23f53b38d30f7cec45f39bf5d2b59bcb030cad36b2e4d71a06a",
+  "publishedAt": "2026-12-14T11:05:05Z",
   "notes": [
-    "播放队列每一行最左边那个数字序号去掉了，换成这首歌自己的封面（正在唱的那行照旧染上强调色）",
-    "横屏下队列面板不再是铺满整屏的大框：收成左侧一窄条，行高、字号、标题栏一起缩了一圈，站在播放卡左边那块空地上",
-    "面板高度只露整行，滚到哪儿都不会切出半截行；「播放条居中展开」开着时仍叠在卡片上方，不和卡片抢地方"
+    "横屏的队列面板不再贴左边：右边收到播放卡边上（只留 20px），中间那条大缝没了，高度也放宽到能露四行",
+    "面板换成和播放卡同一套磨砂（38% 白 + blur32 saturate190），左边白乎乎、右边玻璃感的两套材质现在一致了",
+    "面板里加了一层水流：白雾慢慢漂、主题色涟漪反向荡、一道扫光横掠、两道细水纹一直往右淌；系统关掉动效就静止"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.63/Huanhu-0.3.63-vc666.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.63/Huanhu-0.3.63-vc666.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.63-vc666.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.64/Huanhu-0.3.64-vc667.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.64/Huanhu-0.3.64-vc667.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.64-vc667.apk"
   ]
 }
