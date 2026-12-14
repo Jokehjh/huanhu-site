@@ -1,19 +1,18 @@
 {
-  "version": "0.3.62",
-  "versionCode": 665,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.62-vc665.apk",
-  "size": 19425604,
-  "sha256": "80e96710778a9f62510315d274bfa735072b33da4e66c8696a7d3cc68cc85ea3",
-  "publishedAt": "2026-12-14T09:51:56Z",
+  "version": "0.3.63",
+  "versionCode": 666,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.63-vc666.apk",
+  "size": 19425828,
+  "sha256": "82fdf2307cbec57d487303061615e8b8ea381e796cf31d08749ce9aba66bb257",
+  "publishedAt": "2026-12-14T10:30:17Z",
   "notes": [
-    "手机档播放卡的「列表」按钮不再打开命令面板，而是照主人给的样式在卡片上方展开一块「播放队列」",
-    "队列每一行：序号、歌名、歌手；正在唱的那一行用主题强调色标出（圆点 + 高亮底）",
-    "每行右侧两颗：下一首播放、从队列移除（正在唱的那首不能移除）",
-    "面板高度跟着卡片量出来，卡片收回圆盘时面板一起收；Esc 或右上角 × 关闭"
+    "播放队列每一行最左边那个数字序号去掉了，换成这首歌自己的封面（正在唱的那行照旧染上强调色）",
+    "横屏下队列面板不再是铺满整屏的大框：收成左侧一窄条，行高、字号、标题栏一起缩了一圈，站在播放卡左边那块空地上",
+    "面板高度只露整行，滚到哪儿都不会切出半截行；「播放条居中展开」开着时仍叠在卡片上方，不和卡片抢地方"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.62/Huanhu-0.3.62-vc665.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.62/Huanhu-0.3.62-vc665.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.62-vc665.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.63/Huanhu-0.3.63-vc666.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.63/Huanhu-0.3.63-vc666.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.63-vc666.apk"
   ]
 }
