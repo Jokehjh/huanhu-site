@@ -1,24 +1,25 @@
 {
-  "version": "0.3.79",
-  "versionCode": 682,
-  "apk": "Huanhu-0.3.79-vc682.apk",
-  "size": 19426153,
-  "sha256": "5385edf70b22947f5728053d6b694e22982070c016c6157c5624ea89fcd0db01",
-  "publishedAt": "2026-12-15T11:22:00+08:00",
+  "version": "0.3.80",
+  "versionCode": 683,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.80-vc683.apk",
+  "size": 19426594,
+  "sha256": "8ee10e95c4d59f07667187eea73dd623040abe24c4b8ee4a145803e8c0eb0bb1",
+  "publishedAt": "2026-12-15T14:05:00+08:00",
   "notes": [
-    "幻湖页右上角去掉导入歌单，换成管理歌单：自己建的歌单可在里面改名或删除",
-    "新建歌单只负责新建，不再碰已有歌单；删除只删歌单，里面的歌不受影响",
-    "顶部那排页签仍在同一只胶囊里，竖屏横屏不再重叠",
-    "更新通道加固：十几条线路并发检查、国内公共 DNS 兜底、CDN 直达下载"
+    "更新通道改到新官网，连上一次以后不会再弹「连不上」",
+    "查更新改成缓存优先，进设置页马上有结果，手点检查才走真网络",
+    "下载并发提到 8 路，官网和镜像同时量速，装包明显更快",
+    "修好更新清单解析：官网给出的版本以前会被判成无效，导致查不到新版"
   ],
   "mirrors": [
-    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.79-vc682.apk",
-    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.79-vc682.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.79/Huanhu-0.3.79-vc682.apk",
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.79/Huanhu-0.3.79-vc682.apk",
-    "https://ghproxy.net/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.79/Huanhu-0.3.79-vc682.apk",
-    "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.79-vc682.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.79/Huanhu-0.3.79-vc682.apk"
+    "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.80-vc683.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.80-vc683.apk",
+    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.80-vc683.apk",
+    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.80-vc683.apk",
+    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.80-vc683.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.80/Huanhu-0.3.80-vc683.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.80/Huanhu-0.3.80-vc683.apk",
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.80/Huanhu-0.3.80-vc683.apk"
   ],
-  "url": "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu-site@latest/assets/Huanhu-0.3.79-vc682.apk"
+  "url": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.80-vc683.apk"
 }
