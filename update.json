@@ -1,25 +1,25 @@
 {
-  "version": "0.3.76",
-  "versionCode": 679,
-  "apk": "Huanhu-0.3.76-vc679.apk",
-  "size": 19427176,
-  "sha256": "dbea85adfa158293b3f62a24ada9f06126c60f4ea281a4177d39f4c223b273bb",
-  "publishedAt": "2026-12-15T09:58:00+08:00",
+  "version": "0.3.77",
+  "versionCode": 680,
+  "apk": "Huanhu-0.3.77-vc680.apk",
+  "size": 19427108,
+  "sha256": "7abe61773cb9e3a7be885aa42169efb92d875021e833218c1d0e0616ecbb33ae",
+  "publishedAt": "2026-12-15T10:15:00+08:00",
   "notes": [
     "更新检查改为十几条线路同时请求，任意一条通就能发现新版本",
-    "新增国内 CDN 更新线路，检查与下载都更快",
-    "下载新增断点换源：某条线路卡住会自动换下一条接着下",
-    "全部线路都不通时，仍会显示上次记录的版本并提示可去官网下载",
-    "首页与幻湖页顶部页签合并为一只胶囊，竖屏横屏都不再重叠"
+    "新增国内公共 DNS 解析，运营商解析被干扰时也能连上更新服务器",
+    "新增国内 CDN 直达下载，检查与下载都更快",
+    "一路全断时会自动再试一次；仍然不通就显示上次记录的版本并提示去官网下载",
+    "下载支持断点换源：某条线路卡住会自动换下一条接着下"
   ],
   "mirrors": [
-    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.76-vc679.apk",
-    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.76-vc679.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.76/Huanhu-0.3.76-vc679.apk",
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.76/Huanhu-0.3.76-vc679.apk",
-    "https://ghproxy.net/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.76/Huanhu-0.3.76-vc679.apk",
-    "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.76-vc679.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.76/Huanhu-0.3.76-vc679.apk"
+    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.77-vc680.apk",
+    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.77-vc680.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.77/Huanhu-0.3.77-vc680.apk",
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.77/Huanhu-0.3.77-vc680.apk",
+    "https://ghproxy.net/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.77/Huanhu-0.3.77-vc680.apk",
+    "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.77-vc680.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.77/Huanhu-0.3.77-vc680.apk"
   ],
-  "url": "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.76-vc679.apk"
+  "url": "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.77-vc680.apk"
 }
