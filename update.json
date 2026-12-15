@@ -1,20 +1,22 @@
 {
-  "version": "0.3.74",
-  "versionCode": 677,
-  "apk": "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.74/Huanhu-0.3.74-vc677.apk",
-  "size": 19427715,
-  "sha256": "81f720bfb9487f5cf7ae3fec89ccae2cc4fcd85c51c4e575e146b9a059525b0a",
-  "publishedAt": "2026-12-15T11:40:00+08:00",
+  "version": "0.3.75",
+  "versionCode": 678,
+  "apk": "Huanhu-0.3.75-vc678.apk",
+  "size": 19427512,
+  "sha256": "4c2255b4484bf5deefe102257ce9621e9a61654f03fd14a05f0f13ac82491be1",
+  "publishedAt": "2026-12-15T09:40:00+08:00",
   "notes": [
-    "新增 首页顶部页签加「幻湖」：和歌单、推荐、专辑排在同一只胶囊里，一点就进幻湖歌单",
-    "新增 设置 → 界面与歌单 → 在线音源的页签里加「幻湖」开关，关掉首页就不显示这一页",
-    "新增 幻湖页左上角返回钮：从首页点进幻湖后一键回在线歌单",
-    "新增 播放页、队列里红心过的歌会记进幻湖「我喜欢的音乐」，在幻湖里都能看到"
+    "首页与幻湖页的顶部页签合并为同一只胶囊：歌单、推荐、专辑与幻湖并排，一键切换",
+    "新建歌单与导入歌单两颗按钮并入同一只胶囊，竖屏与横屏都不再重叠",
+    "移除原来的全部入口与调整歌单顺序按钮，页签排列更清爽",
+    "设置「界面与歌单」里可单独开关幻湖页签",
+    "播放页与队列中红心过的歌曲会同步出现在幻湖的我喜欢的音乐中"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.74/Huanhu-0.3.74-vc677.apk",
-    "https://ghproxy.net/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.74/Huanhu-0.3.74-vc677.apk",
-    "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.74-vc677.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.74/Huanhu-0.3.74-vc677.apk"
-  ]
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.75/Huanhu-0.3.75-vc678.apk",
+    "https://ghproxy.net/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.75/Huanhu-0.3.75-vc678.apk",
+    "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.75-vc678.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.75/Huanhu-0.3.75-vc678.apk"
+  ],
+  "url": "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.75/Huanhu-0.3.75-vc678.apk"
 }
