@@ -1,26 +1,24 @@
 {
-  "version": "0.3.82",
-  "versionCode": 685,
-  "apk": "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.82-vc685.apk",
-  "size": 19430150,
-  "sha256": "f4fac0fd43b1cd2f84c723cf4e7daa3008c56da5ab6724a282e151e126b25f42",
-  "publishedAt": "2026-12-15T16:20:00+08:00",
+  "version": "0.3.83",
+  "versionCode": 686,
+  "apk": "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.83-vc686.apk",
+  "size": 19429850,
+  "sha256": "7f0fdd2a1bc3ee80ef7bf1ff4f9753ba6451c9f1b6fbf62d67d6c9087855978c",
+  "publishedAt": "2026-12-15T16:55:00+08:00",
   "notes": [
-    "修好更新下载：不会再下到一半跳回 0 从头再来，断了就从断点接着下",
-    "下载改成同一个源开 8 条连接，速度比原来快好几倍",
-    "不再把几个镜像的文件拼在一起，装包一次校验就过，不会反复重下",
-    "检查更新更快：第一份清单回来就出结果，不用干等",
-    "修好「明明已经是最新版，还一直提示有新版」"
+    "播放队列改干净：去掉每行的红心和星星，只留一颗「＋」和「×」",
+    "「＋」就是添加到歌单，点开直接选歌单或新建",
+    "「×」留在最右，还是从队列里移除这一首"
   ],
   "mirrors": [
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.82-vc685.apk",
-    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.82-vc685.apk",
-    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.82-vc685.apk",
-    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.82-vc685.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.82/Huanhu-0.3.82-vc685.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.82/Huanhu-0.3.82-vc685.apk",
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.82/Huanhu-0.3.82-vc685.apk",
-    "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.82-vc685.apk"
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.83-vc686.apk",
+    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.83-vc686.apk",
+    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.83-vc686.apk",
+    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.83-vc686.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.83/Huanhu-0.3.83-vc686.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.83/Huanhu-0.3.83-vc686.apk",
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.83/Huanhu-0.3.83-vc686.apk",
+    "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.83-vc686.apk"
   ],
-  "url": "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.82-vc685.apk"
+  "url": "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.83-vc686.apk"
 }
