@@ -1,25 +1,25 @@
 {
-  "version": "0.3.80",
-  "versionCode": 683,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.80-vc683.apk",
-  "size": 19426594,
-  "sha256": "8ee10e95c4d59f07667187eea73dd623040abe24c4b8ee4a145803e8c0eb0bb1",
-  "publishedAt": "2026-12-15T14:05:00+08:00",
+  "version": "0.3.81",
+  "versionCode": 684,
+  "apk": "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.81-vc684.apk",
+  "size": 19430074,
+  "sha256": "25efe550053c06c1d20485c858867039fc5eb834edc5f634178dfd7371717ee0",
+  "publishedAt": "2026-12-15T15:05:00+08:00",
   "notes": [
-    "更新通道改到新官网，连上一次以后不会再弹「连不上」",
-    "查更新改成缓存优先，进设置页马上有结果，手点检查才走真网络",
-    "下载并发提到 8 路，官网和镜像同时量速，装包明显更快",
-    "修好更新清单解析：官网给出的版本以前会被判成无效，导致查不到新版"
+    "管理歌单重做：每张歌单都有封面、名字、歌曲数，删哪张一眼看清",
+    "每行都有「改名」和「删除」两颗按钮，不再只有一个垃圾桶",
+    "删除前会在这一行问「删除「名字」？」，确认也只删这一张",
+    "修了白天模式下歌单名字看不见的问题（白底白字）"
   ],
   "mirrors": [
-    "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.80-vc683.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.80-vc683.apk",
-    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.80-vc683.apk",
-    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.80-vc683.apk",
-    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.80-vc683.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.80/Huanhu-0.3.80-vc683.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.80/Huanhu-0.3.80-vc683.apk",
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.80/Huanhu-0.3.80-vc683.apk"
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.81-vc684.apk",
+    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.81-vc684.apk",
+    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.81-vc684.apk",
+    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.81-vc684.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.81/Huanhu-0.3.81-vc684.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.81/Huanhu-0.3.81-vc684.apk",
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.81/Huanhu-0.3.81-vc684.apk",
+    "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.81-vc684.apk"
   ],
-  "url": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.80-vc683.apk"
+  "url": "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.81-vc684.apk"
 }
