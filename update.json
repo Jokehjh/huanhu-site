@@ -1,24 +1,21 @@
 {
-  "version": "0.3.83",
-  "versionCode": 686,
-  "apk": "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.83-vc686.apk",
-  "size": 19429850,
-  "sha256": "7f0fdd2a1bc3ee80ef7bf1ff4f9753ba6451c9f1b6fbf62d67d6c9087855978c",
-  "publishedAt": "2026-12-15T16:55:00+08:00",
+  "version": "0.3.84",
+  "versionCode": 687,
+  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.84-vc687.apk",
+  "size": 19430070,
+  "sha256": "68915184d830e0ab8edb0d143ebac06ecf230b52e7f2ba4a994bf1ff0382916f",
+  "publishedAt": "2026-12-15T17:15:00+08:00",
   "notes": [
-    "播放队列改干净：去掉每行的红心和星星，只留一颗「＋」和「×」",
-    "「＋」就是添加到歌单，点开直接选歌单或新建",
-    "「×」留在最右，还是从队列里移除这一首"
+    "更新进度只往前不往回：不会再出现「到 100% 又跳回 1%」",
+    "下载失败时直接给一颗「用浏览器下载」，交给系统下载器接着下",
+    "更新源换成几个稳定的加速节点，不再把不同镜像的字节拼在一起"
   ],
   "mirrors": [
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.83-vc686.apk",
-    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.83-vc686.apk",
-    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.83-vc686.apk",
-    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.83-vc686.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.83/Huanhu-0.3.83-vc686.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.83/Huanhu-0.3.83-vc686.apk",
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.83/Huanhu-0.3.83-vc686.apk",
-    "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.83-vc686.apk"
+    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.84-vc687.apk",
+    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.84-vc687.apk",
+    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.84-vc687.apk",
+    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.84-vc687.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.84/Huanhu-0.3.84-vc687.apk"
   ],
-  "url": "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.83-vc686.apk"
+  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.84-vc687.apk"
 }
