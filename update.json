@@ -1,21 +1,21 @@
 {
-  "version": "0.3.101",
-  "versionCode": 704,
-  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.101-vc704.apk",
-  "size": 19450262,
-  "sha256": "1719228783b108c2830857aea19069f376b51bc3121324e8f7616eba4630b243",
-  "publishedAt": "2026-12-17T17:06:38+08:00",
+  "version": "0.3.102",
+  "versionCode": 705,
+  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.102-vc705.apk",
+  "size": 19450286,
+  "sha256": "d7f2f5831a1540d76dacb6ec2c72e7d0997e9f1745dba9b5a3ba1c2ac553fc96",
+  "publishedAt": "2026-12-17T17:34:00+08:00",
   "notes": [
-    "修复首页点播放卡滑杆后播放台自动收起的问题，播放卡保持展开，设置面板浮于上层",
-    "新增更新下载前台保活，切后台或锁屏时下载继续，通知栏实时显示进度",
-    "首页播放面板新增左上关闭按钮，也可点击外部或按返回键关闭"
+    "修复首页点击播放卡滑杆按钮后设置面板无法弹出的问题，面板现在正常浮起且播放卡保持展开",
+    "修复首页可双指缩放的问题，关闭网页与 WebView 自带的页面缩放",
+    "加固更新下载前台服务在部分机型或通知权限受限时的稳定性"
   ],
   "mirrors": [
-    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.101-vc704.apk",
-    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.101-vc704.apk",
-    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.101-vc704.apk",
-    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.101-vc704.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.101/Huanhu-0.3.101-vc704.apk"
+    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.102-vc705.apk",
+    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.102-vc705.apk",
+    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.102-vc705.apk",
+    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.102-vc705.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.102/Huanhu-0.3.102-vc705.apk"
   ],
-  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.101-vc704.apk"
+  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.102-vc705.apk"
 }
