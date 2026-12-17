@@ -1,19 +1,20 @@
 {
-  "version": "0.3.98",
-  "versionCode": 701,
-  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.98-vc701.apk",
-  "size": 19449890,
-  "sha256": "a4d056fc8cfbcab5f5ea916b26d99ae4575171cfd374e6c8e28bb7ff2b36c9fa",
-  "publishedAt": "2026-12-17T15:10:15+08:00",
+  "version": "0.3.99",
+  "versionCode": 702,
+  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.99-vc702.apk",
+  "size": 19449854,
+  "sha256": "61e32bf6efc560968ba9cc0a2e809b094012d687dee77acf1da4751d4d8d1abe",
+  "publishedAt": "2026-12-17T15:54:52+08:00",
   "notes": [
-    "修复首页歌单、网格页底部播放卡上的播放面板按钮点击无反应的问题，点击后会进入播放页并自动展开面板"
+    "优化应用内更新下载：改为单条流下载，下载完成后直接拉起安装，不再因分段、哈希校验或换源重新下载",
+    "已完整下载的安装包按版本直接复用，重试安装无需重新下载"
   ],
   "mirrors": [
-    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.98-vc701.apk",
-    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.98-vc701.apk",
-    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.98-vc701.apk",
-    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.98-vc701.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.98/Huanhu-0.3.98-vc701.apk"
+    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.99-vc702.apk",
+    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.99-vc702.apk",
+    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.99-vc702.apk",
+    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.99-vc702.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.99/Huanhu-0.3.99-vc702.apk"
   ],
-  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.98-vc701.apk"
+  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.99-vc702.apk"
 }
