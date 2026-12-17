@@ -1,21 +1,21 @@
 {
-  "version": "0.3.102",
-  "versionCode": 705,
-  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.102-vc705.apk",
-  "size": 19450286,
-  "sha256": "d7f2f5831a1540d76dacb6ec2c72e7d0997e9f1745dba9b5a3ba1c2ac553fc96",
-  "publishedAt": "2026-12-17T17:34:00+08:00",
+  "version": "0.3.103",
+  "versionCode": 706,
+  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.103-vc706.apk",
+  "size": 19450974,
+  "sha256": "d0f4162fbbf807caefd612a48ff7979c5c2ec9210392184710f0bfd0a6cc3b9d",
+  "publishedAt": "2026-12-17T17:53:00+08:00",
   "notes": [
-    "修复首页点击播放卡滑杆按钮后设置面板无法弹出的问题，面板现在正常浮起且播放卡保持展开",
-    "修复首页可双指缩放的问题，关闭网页与 WebView 自带的页面缩放",
-    "加固更新下载前台服务在部分机型或通知权限受限时的稳定性"
+    "播放面板底部页签精简为歌词、控制两项，移除封面、播放列表、音质入口",
+    "在线播放音质改为大列表选择样式，并移入设置的播放设置中",
+    "移除控制页的关闭循环快捷卡片，循环模式切换仍可在播放卡队列弹层使用"
   ],
   "mirrors": [
-    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.102-vc705.apk",
-    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.102-vc705.apk",
-    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.102-vc705.apk",
-    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.102-vc705.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.102/Huanhu-0.3.102-vc705.apk"
+    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.103-vc706.apk",
+    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.103-vc706.apk",
+    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.103-vc706.apk",
+    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.103-vc706.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.103/Huanhu-0.3.103-vc706.apk"
   ],
-  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.102-vc705.apk"
+  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.103-vc706.apk"
 }
