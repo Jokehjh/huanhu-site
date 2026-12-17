@@ -1,20 +1,21 @@
 {
-  "version": "0.3.100",
-  "versionCode": 703,
-  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.100-vc703.apk",
-  "size": 19450030,
-  "sha256": "2550c3e51e2f0e97ba400644d8f887ad43967629da3f2fd1dd88e652de3cdd3d",
-  "publishedAt": "2026-12-17T16:34:05+08:00",
+  "version": "0.3.101",
+  "versionCode": 704,
+  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.101-vc704.apk",
+  "size": 19450262,
+  "sha256": "1719228783b108c2830857aea19069f376b51bc3121324e8f7616eba4630b243",
+  "publishedAt": "2026-12-17T17:06:38+08:00",
   "notes": [
-    "修复首页歌单/网格页点击播放卡滑杆按钮会跳转全屏播放页的问题，现在直接在当前页弹出播放设置面板",
-    "新增首页播放面板点击外部区域或按返回键关闭"
+    "修复首页点播放卡滑杆后播放台自动收起的问题，播放卡保持展开，设置面板浮于上层",
+    "新增更新下载前台保活，切后台或锁屏时下载继续，通知栏实时显示进度",
+    "首页播放面板新增左上关闭按钮，也可点击外部或按返回键关闭"
   ],
   "mirrors": [
-    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.100-vc703.apk",
-    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.100-vc703.apk",
-    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.100-vc703.apk",
-    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.100-vc703.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.100/Huanhu-0.3.100-vc703.apk"
+    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.101-vc704.apk",
+    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.101-vc704.apk",
+    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.101-vc704.apk",
+    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.101-vc704.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.101/Huanhu-0.3.101-vc704.apk"
   ],
-  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.100-vc703.apk"
+  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.101-vc704.apk"
 }
