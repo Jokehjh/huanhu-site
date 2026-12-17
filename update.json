@@ -1,20 +1,19 @@
 {
-  "version": "0.3.97",
-  "versionCode": 700,
-  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.97-vc700.apk",
-  "size": 19449790,
-  "sha256": "3565ea1c0f446d25a517313fbb477c05e1be5c63944469db1820fce4ff109173",
-  "publishedAt": "2026-12-17T14:46:39+08:00",
+  "version": "0.3.98",
+  "versionCode": 701,
+  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.98-vc701.apk",
+  "size": 19449890,
+  "sha256": "a4d056fc8cfbcab5f5ea916b26d99ae4575171cfd374e6c8e28bb7ff2b36c9fa",
+  "publishedAt": "2026-12-17T15:10:15+08:00",
   "notes": [
-    "修复应用内更新下载到 100% 后又从头重复下载的问题，已完整下载的安装包会直接复用",
-    "修复部分机型更新完成后识别不到已下载版本、反复提示下载的问题"
+    "修复首页歌单、网格页底部播放卡上的播放面板按钮点击无反应的问题，点击后会进入播放页并自动展开面板"
   ],
   "mirrors": [
-    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.97-vc700.apk",
-    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.97-vc700.apk",
-    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.97-vc700.apk",
-    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.97-vc700.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.97/Huanhu-0.3.97-vc700.apk"
+    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.98-vc701.apk",
+    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.98-vc701.apk",
+    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.98-vc701.apk",
+    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.98-vc701.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.98/Huanhu-0.3.98-vc701.apk"
   ],
-  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.97-vc700.apk"
+  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.98-vc701.apk"
 }
