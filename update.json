@@ -1,20 +1,20 @@
 {
-  "version": "0.3.96",
-  "versionCode": 699,
-  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.96-vc699.apk",
-  "size": 19450050,
-  "sha256": "6fbe6f10e1178040afc36c2854a7623b44b2b8cf284fdfc4acf5b9128c652750",
-  "publishedAt": "2026-12-17T14:12:36+08:00",
+  "version": "0.3.97",
+  "versionCode": 700,
+  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.97-vc700.apk",
+  "size": 19449790,
+  "sha256": "3565ea1c0f446d25a517313fbb477c05e1be5c63944469db1820fce4ff109173",
+  "publishedAt": "2026-12-17T14:46:39+08:00",
   "notes": [
-    "播放卡歌名右侧新增播放面板开关，面板打开时变为关闭按钮",
-    "移除手机紧凑档右下角的悬浮滑杆按钮，功能已并入播放卡"
+    "修复应用内更新下载到 100% 后又从头重复下载的问题，已完整下载的安装包会直接复用",
+    "修复部分机型更新完成后识别不到已下载版本、反复提示下载的问题"
   ],
   "mirrors": [
-    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.96-vc699.apk",
-    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.96-vc699.apk",
-    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.96-vc699.apk",
-    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.96-vc699.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.96/Huanhu-0.3.96-vc699.apk"
+    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.97-vc700.apk",
+    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.97-vc700.apk",
+    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.97-vc700.apk",
+    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.97-vc700.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.97/Huanhu-0.3.97-vc700.apk"
   ],
-  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.96-vc699.apk"
+  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.97-vc700.apk"
 }
