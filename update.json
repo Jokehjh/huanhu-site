@@ -1,19 +1,20 @@
 {
-  "version": "0.3.111",
-  "versionCode": 714,
-  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.111-vc714.apk",
-  "size": 19448385,
-  "sha256": "82fb004a94616e5d56402476c477e8f64e04d4384a3f08eb7f01552b7ca5fd25",
-  "publishedAt": "2026-12-18T15:18:33+08:00",
+  "version": "0.3.112",
+  "versionCode": 715,
+  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.112-vc715.apk",
+  "size": 19448365,
+  "sha256": "4fa6b69a4038f692f3bd29b887b3a92a60f80b5c242f368072ad920a6eada3df",
+  "publishedAt": "2026-12-18T15:49:22+08:00",
   "notes": [
-    "竖屏面板让到播放卡上方留小缝、不再压住；横屏面板贴基线，与右下播放卡底边齐平"
+    "竖屏面板退到播放卡上方留小缝、不再压住；横屏面板落到左下、与右下播放卡底边齐平",
+    "让位几何只按视口方向判定，不再受胶囊/紧凑布局状态误判影响"
   ],
   "mirrors": [
-    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.111-vc714.apk",
-    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.111-vc714.apk",
-    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.111-vc714.apk",
-    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.111-vc714.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.111/Huanhu-0.3.111-vc714.apk"
+    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.112-vc715.apk",
+    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.112-vc715.apk",
+    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.112-vc715.apk",
+    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.112-vc715.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.112/Huanhu-0.3.112-vc715.apk"
   ],
-  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.111-vc714.apk"
+  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.112-vc715.apk"
 }
