@@ -1,21 +1,20 @@
 {
-  "version": "0.3.103",
-  "versionCode": 706,
-  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.103-vc706.apk",
-  "size": 19450974,
-  "sha256": "d0f4162fbbf807caefd612a48ff7979c5c2ec9210392184710f0bfd0a6cc3b9d",
-  "publishedAt": "2026-12-17T17:53:00+08:00",
+  "version": "0.3.104",
+  "versionCode": 707,
+  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.104-vc707.apk",
+  "size": 19450690,
+  "sha256": "ec27f382c83c8c5fb9e18ef118c5fec6620a44468908040c87fff85f1cbe79c2",
+  "publishedAt": "2026-12-18T11:20:00+08:00",
   "notes": [
-    "播放面板底部页签精简为歌词、控制两项，移除封面、播放列表、音质入口",
-    "在线播放音质改为大列表选择样式，并移入设置的播放设置中",
-    "移除控制页的关闭循环快捷卡片，循环模式切换仍可在播放卡队列弹层使用"
+    "在线播放音质改为设置卡片内可折叠展开的选择行，不再弹出居中白窗",
+    "收起时显示当前档位，展开后可选标准、高品质、超高品质、无损、Hi-Res"
   ],
   "mirrors": [
-    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.103-vc706.apk",
-    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.103-vc706.apk",
-    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.103-vc706.apk",
-    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.103-vc706.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.103/Huanhu-0.3.103-vc706.apk"
+    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.104-vc707.apk",
+    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.104-vc707.apk",
+    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.104-vc707.apk",
+    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.104-vc707.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.104/Huanhu-0.3.104-vc707.apk"
   ],
-  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.103-vc706.apk"
+  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.104-vc707.apk"
 }
