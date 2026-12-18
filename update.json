@@ -1,19 +1,19 @@
 {
-  "version": "0.3.108",
-  "versionCode": 711,
-  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.108-vc711.apk",
-  "size": 19449693,
-  "sha256": "41da5e449ca3a9ffafc65cf1f400d8748e66ac0ae0efbc4d94b720c900be73cc",
-  "publishedAt": "2026-12-18T13:31:00+08:00",
+  "version": "0.3.109",
+  "versionCode": 712,
+  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.109-vc712.apk",
+  "size": 19448337,
+  "sha256": "0c00d23923613f3e5d3ab36209f21d7f8924c8fc3c7765cabc884fdd19e921cc",
+  "publishedAt": "2026-12-18T14:07:00+08:00",
   "notes": [
-    "横屏下面板停靠到左侧空白区域，竖屏保持右侧；去掉面板左上角的关闭叉号，点外部或右下角按钮即可关闭"
+    "去掉面板顶部歌曲信息头；背景不再压暗；面板收窄并底边对齐播放条；横屏首页播放卡贴右下角显示"
   ],
   "mirrors": [
-    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.108-vc711.apk",
-    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.108-vc711.apk",
-    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.108-vc711.apk",
-    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.108-vc711.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.108/Huanhu-0.3.108-vc711.apk"
+    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.109-vc712.apk",
+    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.109-vc712.apk",
+    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.109-vc712.apk",
+    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.109-vc712.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.109/Huanhu-0.3.109-vc712.apk"
   ],
-  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.108-vc711.apk"
+  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.109-vc712.apk"
 }
