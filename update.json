@@ -1,21 +1,20 @@
 {
-  "version": "0.3.115",
-  "versionCode": 718,
-  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.115-vc718.apk",
-  "size": 19573340,
-  "sha256": "d5620f5286cfba248e7c039ca25a727701033c326ff32dc5f3401cf2f94b6220",
-  "publishedAt": "2026-12-18T19:09:26+08:00",
+  "version": "0.3.116",
+  "versionCode": 719,
+  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.116-vc719.apk",
+  "size": 19573404,
+  "sha256": "4984dc2af006231fa072142efa75bb618de4616e2d7aad2fd1dd23ce39c69c36",
+  "publishedAt": "2026-12-18T19:48:53+08:00",
   "notes": [
-    "18 个歌词样式改为贴合各自动画表现的两字名称",
-    "重做雨窗、街景两张偏暗吓人的封面",
-    "横屏控制面板右移，贴近右下播放卡、只留小缝"
+    "横屏控制面板移到播放卡对面：卡在左时面板贴右，不再压住左下播放卡",
+    "面板把手按钮同步跟到同侧"
   ],
   "mirrors": [
-    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.115-vc718.apk",
-    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.115-vc718.apk",
-    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.115-vc718.apk",
-    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.115-vc718.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.115/Huanhu-0.3.115-vc718.apk"
+    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.116-vc719.apk",
+    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.116-vc719.apk",
+    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.116-vc719.apk",
+    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.116-vc719.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.116/Huanhu-0.3.116-vc719.apk"
   ],
-  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.115-vc718.apk"
+  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.116-vc719.apk"
 }
