@@ -1,19 +1,19 @@
 {
-  "version": "0.3.105",
-  "versionCode": 708,
-  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.105-vc708.apk",
-  "size": 19450906,
-  "sha256": "51346fec7f95c33599e7f1cefe935d137e73251b794d97d13e8712cd08a0c8c5",
-  "publishedAt": "2026-12-18T11:53:00+08:00",
+  "version": "0.3.106",
+  "versionCode": 709,
+  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.106-vc709.apk",
+  "size": 19450946,
+  "sha256": "1709d96adeee0f653984016f17272fd5e456ae5314daeefadf98aa2c5950d28f",
+  "publishedAt": "2026-12-18T12:17:00+08:00",
   "notes": [
-    "修复首页打开播放面板时控制台被底部播放卡压住的层级问题，面板现在浮在播放卡上层"
+    "智能过渡、音频效果器两个功能卡片从控制页移入歌词页，控制页只保留音量与外观主题设置"
   ],
   "mirrors": [
-    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.105-vc708.apk",
-    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.105-vc708.apk",
-    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.105-vc708.apk",
-    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.105-vc708.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.105/Huanhu-0.3.105-vc708.apk"
+    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.106-vc709.apk",
+    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.106-vc709.apk",
+    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.106-vc709.apk",
+    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.106-vc709.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.106/Huanhu-0.3.106-vc709.apk"
   ],
-  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.105-vc708.apk"
+  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.106-vc709.apk"
 }
