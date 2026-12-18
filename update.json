@@ -1,20 +1,19 @@
 {
-  "version": "0.3.104",
-  "versionCode": 707,
-  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.104-vc707.apk",
-  "size": 19450690,
-  "sha256": "ec27f382c83c8c5fb9e18ef118c5fec6620a44468908040c87fff85f1cbe79c2",
-  "publishedAt": "2026-12-18T11:20:00+08:00",
+  "version": "0.3.105",
+  "versionCode": 708,
+  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.105-vc708.apk",
+  "size": 19450906,
+  "sha256": "51346fec7f95c33599e7f1cefe935d137e73251b794d97d13e8712cd08a0c8c5",
+  "publishedAt": "2026-12-18T11:53:00+08:00",
   "notes": [
-    "在线播放音质改为设置卡片内可折叠展开的选择行，不再弹出居中白窗",
-    "收起时显示当前档位，展开后可选标准、高品质、超高品质、无损、Hi-Res"
+    "修复首页打开播放面板时控制台被底部播放卡压住的层级问题，面板现在浮在播放卡上层"
   ],
   "mirrors": [
-    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.104-vc707.apk",
-    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.104-vc707.apk",
-    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.104-vc707.apk",
-    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.104-vc707.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.104/Huanhu-0.3.104-vc707.apk"
+    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.105-vc708.apk",
+    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.105-vc708.apk",
+    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.105-vc708.apk",
+    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.105-vc708.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.105/Huanhu-0.3.105-vc708.apk"
   ],
-  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.104-vc707.apk"
+  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.105-vc708.apk"
 }
