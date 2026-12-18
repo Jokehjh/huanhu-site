@@ -1,20 +1,19 @@
 {
-  "version": "0.3.116",
-  "versionCode": 719,
-  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.116-vc719.apk",
-  "size": 19573404,
-  "sha256": "4984dc2af006231fa072142efa75bb618de4616e2d7aad2fd1dd23ce39c69c36",
-  "publishedAt": "2026-12-18T19:48:53+08:00",
+  "version": "0.3.117",
+  "versionCode": 720,
+  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.117-vc720.apk",
+  "size": 19573576,
+  "sha256": "a18f8e6d489705ad63be8c84ed561db58a23ee3d52c40053679c8d1f1f92d585",
+  "publishedAt": "2026-12-18T20:55:31+08:00",
   "notes": [
-    "横屏控制面板移到播放卡对面：卡在左时面板贴右，不再压住左下播放卡",
-    "面板把手按钮同步跟到同侧"
+    "横屏控制面板贴着播放卡长出去，收窄面板与播放卡之间的缝隙"
   ],
   "mirrors": [
-    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.116-vc719.apk",
-    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.116-vc719.apk",
-    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.116-vc719.apk",
-    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.116-vc719.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.116/Huanhu-0.3.116-vc719.apk"
+    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.117-vc720.apk",
+    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.117-vc720.apk",
+    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.117-vc720.apk",
+    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.117-vc720.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.117/Huanhu-0.3.117-vc720.apk"
   ],
-  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.116-vc719.apk"
+  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.117-vc720.apk"
 }
