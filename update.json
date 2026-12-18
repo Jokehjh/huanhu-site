@@ -1,19 +1,19 @@
 {
-  "version": "0.3.107",
-  "versionCode": 710,
-  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.107-vc710.apk",
-  "size": 19449789,
-  "sha256": "ea83907f0a8f9f19df4098b8656c0514d8c5be1a426433f2a500618ea2f8257a",
-  "publishedAt": "2026-12-18T12:55:00+08:00",
+  "version": "0.3.108",
+  "versionCode": 711,
+  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.108-vc711.apk",
+  "size": 19449693,
+  "sha256": "41da5e449ca3a9ffafc65cf1f400d8748e66ac0ae0efbc4d94b720c900be73cc",
+  "publishedAt": "2026-12-18T13:31:00+08:00",
   "notes": [
-    "控制页精简：去掉音量滑杆、场景行与主题来源/日夜/生成主题区；歌词页去掉音频增益；对应设置都保留在设置窗口内"
+    "横屏下面板停靠到左侧空白区域，竖屏保持右侧；去掉面板左上角的关闭叉号，点外部或右下角按钮即可关闭"
   ],
   "mirrors": [
-    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.107-vc710.apk",
-    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.107-vc710.apk",
-    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.107-vc710.apk",
-    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.107-vc710.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.107/Huanhu-0.3.107-vc710.apk"
+    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.108-vc711.apk",
+    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.108-vc711.apk",
+    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.108-vc711.apk",
+    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.108-vc711.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.108/Huanhu-0.3.108-vc711.apk"
   ],
-  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.107-vc710.apk"
+  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.108-vc711.apk"
 }
