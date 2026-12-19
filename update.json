@@ -1,19 +1,21 @@
 {
-  "version": "0.3.118",
-  "versionCode": 721,
-  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.118-vc721.apk",
-  "size": 19573752,
-  "sha256": "a85de87d1482ce7cbb8bff0be419dc1238c0b1157408dada9826d6f61f037607",
-  "publishedAt": "2026-12-19T11:20:20+08:00",
+  "version": "0.3.119",
+  "versionCode": 722,
+  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.119-vc722.apk",
+  "size": 19573760,
+  "sha256": "0d29e37c8d175eb8bf911c535333f41cdd90b6b68f9ed8d42f6807bb13543449",
+  "publishedAt": "2026-12-19T11:44:45+08:00",
   "notes": [
-    "修复 QQ 音乐登录后仍取不到播放地址、所有歌曲提示未返回音频的问题（对齐上游网页播放器取链接协议与身份形态）"
+    "补齐 QQ 音乐登录会话落库：登录成功后把账号凭据持久化到桥接存储，不再只依赖原生 cookie 罐",
+    "桥接入口按是否含真实账号凭据采纳请求 cookie，避免占位串顶掉登录态",
+    "取播放链接时修正 CDN 域名选择与相对路径拼接"
   ],
   "mirrors": [
-    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.118-vc721.apk",
-    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.118-vc721.apk",
-    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.118-vc721.apk",
-    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.118-vc721.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.118/Huanhu-0.3.118-vc721.apk"
+    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.119-vc722.apk",
+    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.119-vc722.apk",
+    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.119-vc722.apk",
+    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.119-vc722.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.119/Huanhu-0.3.119-vc722.apk"
   ],
-  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.118-vc721.apk"
+  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.119-vc722.apk"
 }
