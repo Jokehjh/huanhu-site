@@ -1,21 +1,21 @@
 {
-  "version": "0.3.120",
-  "versionCode": 723,
-  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.120-vc723.apk",
-  "size": 19573820,
-  "sha256": "533ce834b72b903e580e1a96df62263451539a7cd2df14700555acae4452601f",
-  "publishedAt": "2026-12-19T12:25:27+08:00",
+  "version": "0.3.121",
+  "versionCode": 724,
+  "apk": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.121-vc724.apk",
+  "size": 19574268,
+  "sha256": "a952b010445d77f22475449d7552b6e11d92490c4e46ee7325c3c870ece04520",
+  "publishedAt": "2026-12-19T12:50:07+08:00",
   "notes": [
-    "取播放链接优先使用安卓客户端身份（QIMEI 设备指纹 + 设备会话 + 账号凭据），对齐上游官方客户端主路径",
-    "安卓取链请求去除多余的网页 g_tk；设备指纹与会话引导状态写入诊断留痕",
-    "网页播放器身份保留为后备援，其余网页形态依次回退"
+    "QQ 完整档取不到时自动请求 30 秒试听片段（RS02），受限歌曲不再直接报「未返回音频」",
+    "播放文件名模板对齐官方客户端（FLAC/APE/320/128/m4a），详情档位字段透传",
+    "上游返回的会员、地区、无权限原因码透传到前端，失败提示可区分限制类型"
   ],
   "mirrors": [
-    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.120-vc723.apk",
-    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.120-vc723.apk",
-    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.120-vc723.apk",
-    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.120-vc723.apk",
-    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.120/Huanhu-0.3.120-vc723.apk"
+    "https://jsd.onmicrosoft.cn/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.121-vc724.apk",
+    "https://fastly.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.121-vc724.apk",
+    "https://cdn.jsdmirror.com/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.121-vc724.apk",
+    "https://jokehjh.github.io/huanhu/assets/Huanhu-0.3.121-vc724.apk",
+    "https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.121/Huanhu-0.3.121-vc724.apk"
   ],
-  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.120-vc723.apk"
+  "url": "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu@main/assets/Huanhu-0.3.121-vc724.apk"
 }
